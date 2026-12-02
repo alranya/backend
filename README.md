@@ -18,12 +18,6 @@ A beginner-level REST API project using Node.js and Express.js.
 npm install
 ```
 
-Create a `.env` file:
-
-```env
-PORT=8000
-```
-
 ## Run the Project
 
 ```bash
